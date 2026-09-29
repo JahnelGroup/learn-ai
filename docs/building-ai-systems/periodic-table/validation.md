@@ -21,18 +21,6 @@ Quality isn't optional. It's what separates demos from production. Evaluation me
 
 ## Ev — Evaluation
 
-```
-Position in Periodic Table:
-
-G4: Validation Family
-┌──────────────────────────┐
-│  → [Evaluation]          │  Row 1: Primitives
-│     Guardrails           │  Row 2: Compositions
-│     Red Teaming          │  Row 3: Deployment
-│     Interpretability     │  Row 4: Emerging
-└──────────────────────────┘
-```
-
 ### What It Is
 
 **Evaluation is measuring AI quality through metrics, benchmarks, and human assessment.** If you can't measure it, you can't improve it. The foundation of all quality work.
@@ -120,18 +108,6 @@ Automated metrics are proxies. They correlate with quality but don't capture eve
 ---
 
 ## Gr — Guardrails
-
-```
-Position in Periodic Table:
-
-G4: Validation Family
-┌──────────────────────────┐
-│     Evaluation           │  Row 1: Primitives
-│  → [Guardrails]          │  Row 2: Compositions
-│     Red Teaming          │  Row 3: Deployment
-│     Interpretability     │  Row 4: Emerging
-└──────────────────────────┘
-```
 
 ### What It Is
 
@@ -239,18 +215,6 @@ Input → Input Guardrails → Model → Output Guardrails → Response
 
 ## Rt — Red Teaming
 
-```
-Position in Periodic Table:
-
-G4: Validation Family
-┌──────────────────────────┐
-│     Evaluation           │  Row 1: Primitives
-│     Guardrails           │  Row 2: Compositions
-│  → [Red Teaming]         │  Row 3: Deployment
-│     Interpretability     │  Row 4: Emerging
-└──────────────────────────┘
-```
-
 ### What It Is
 
 **Red teaming is adversarial testing, actively trying to break the AI.** Jailbreaks, prompt injection, data exfiltration attempts. Finding vulnerabilities before attackers do.
@@ -346,18 +310,6 @@ Malicious content in retrieved documents
 ---
 
 ## In — Interpretability
-
-```
-Position in Periodic Table:
-
-G4: Validation Family
-┌──────────────────────────┐
-│     Evaluation           │  Row 1: Primitives
-│     Guardrails           │  Row 2: Compositions
-│     Red Teaming          │  Row 3: Deployment
-│  → [Interpretability]    │  Row 4: Emerging
-└──────────────────────────┘
-```
 
 ### What It Is
 

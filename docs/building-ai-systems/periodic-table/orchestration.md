@@ -21,18 +21,6 @@ You can't orchestrate one thing. This family only exists through combination. Co
 
 ## Cw — Context Windows
 
-```
-Position in Periodic Table:
-
-G3: Orchestration Family
-┌──────────────────────────┐
-│  → [Context Windows]     │  Row 1: Primitives
-│     RAG                  │  Row 2: Compositions
-│     Frameworks           │  Row 3: Deployment
-│     MCP                  │  Row 4: Emerging
-└──────────────────────────┘
-```
-
 ### What It Is
 
 **Context windows are the limited space an LLM can "see" at once.** Managing what goes into context is fundamental orchestration. Every token costs money and attention. Think of it as the model's working memory.
@@ -98,18 +86,6 @@ Research shows models pay most attention to:
 ---
 
 ## Rg — RAG
-
-```
-Position in Periodic Table:
-
-G3: Orchestration Family
-┌──────────────────────────┐
-│     Context Windows      │  Row 1: Primitives
-│  → [RAG]                 │  Row 2: Compositions
-│     Frameworks           │  Row 3: Deployment
-│     MCP                  │  Row 4: Emerging
-└──────────────────────────┘
-```
 
 ### What It Is
 
@@ -187,18 +163,6 @@ The knowledge store can be many things. Vector databases are the most common cho
 
 ## Fw — Frameworks
 
-```
-Position in Periodic Table:
-
-G3: Orchestration Family
-┌──────────────────────────┐
-│     Context Windows      │  Row 1: Primitives
-│     RAG                  │  Row 2: Compositions
-│  → [Frameworks]          │  Row 3: Deployment
-│     MCP                  │  Row 4: Emerging
-└──────────────────────────┘
-```
-
 ### What It Is
 
 **AI frameworks are platforms like LangChain, LlamaIndex, and others that provide the plumbing to connect AI components.** They handle the complexity of building and deploying AI systems.
@@ -268,18 +232,6 @@ Frameworks accelerate development by:
 ---
 
 ## Mc — MCP
-
-```
-Position in Periodic Table:
-
-G3: Orchestration Family
-┌──────────────────────────┐
-│     Context Windows      │  Row 1: Primitives
-│     RAG                  │  Row 2: Compositions
-│     Frameworks           │  Row 3: Deployment
-│  → [MCP]                 │  Row 4: Emerging
-└──────────────────────────┘
-```
 
 ### What It Is
 

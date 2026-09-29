@@ -1,59 +1,10 @@
 import React from 'react';
 import Link from '@docusaurus/Link';
 import styles from './styles.module.css';
-
-const elements = {
-  // Row 1 - Primitives
-  row1: [
-    { symbol: 'Pr', name: 'Prompts', family: 'reactive', path: '/docs/building-ai-systems/periodic-table/reactive#pr--prompts' },
-    { symbol: 'Em', name: 'Embeddings', family: 'retrieval', path: '/docs/building-ai-systems/periodic-table/retrieval#em--embeddings' },
-    { symbol: 'Cw', name: 'Context', family: 'orchestration', path: '/docs/building-ai-systems/periodic-table/orchestration#cw--context-windows' },
-    { symbol: 'Ev', name: 'Evaluation', family: 'validation', path: '/docs/building-ai-systems/periodic-table/validation#ev--evaluation' },
-    { symbol: 'Lg', name: 'LLM', family: 'models', path: '/docs/building-ai-systems/periodic-table/models#lg--llm' },
-  ],
-  // Row 2 - Compositions
-  row2: [
-    { symbol: 'Fc', name: 'Function Call', family: 'reactive', path: '/docs/building-ai-systems/periodic-table/reactive#fc--function-calling' },
-    { symbol: 'Vx', name: 'Vector DB', family: 'retrieval', path: '/docs/building-ai-systems/periodic-table/retrieval#vx--vector-db' },
-    { symbol: 'Rg', name: 'RAG', family: 'orchestration', path: '/docs/building-ai-systems/periodic-table/orchestration#rg--rag' },
-    { symbol: 'Gr', name: 'Guardrails', family: 'validation', path: '/docs/building-ai-systems/periodic-table/validation#gr--guardrails' },
-    { symbol: 'Mm', name: 'Multi-modal', family: 'models', path: '/docs/building-ai-systems/periodic-table/models#mm--multi-modal' },
-  ],
-  // Row 3 - Deployment
-  row3: [
-    { symbol: 'Ag', name: 'Agents', family: 'reactive', path: '/docs/building-ai-systems/periodic-table/reactive#ag--agents' },
-    { symbol: 'Ft', name: 'Fine-tuning', family: 'retrieval', path: '/docs/building-ai-systems/periodic-table/retrieval#ft--fine-tuning' },
-    { symbol: 'Fw', name: 'Frameworks', family: 'orchestration', path: '/docs/building-ai-systems/periodic-table/orchestration#fw--frameworks' },
-    { symbol: 'Rt', name: 'Red Team', family: 'validation', path: '/docs/building-ai-systems/periodic-table/validation#rt--red-teaming' },
-    { symbol: 'Sm', name: 'Small Models', family: 'models', path: '/docs/building-ai-systems/periodic-table/models#sm--small-models' },
-  ],
-  // Row 4 - Emerging
-  row4: [
-    { symbol: 'Ma', name: 'Multi-agent', family: 'reactive', path: '/docs/building-ai-systems/periodic-table/reactive#ma--multi-agent' },
-    { symbol: 'Sy', name: 'Synthetic', family: 'retrieval', path: '/docs/building-ai-systems/periodic-table/retrieval#sy--synthetic-data' },
-    { symbol: 'Mc', name: 'MCP', family: 'orchestration', path: '/docs/building-ai-systems/periodic-table/orchestration#mc--mcp' },
-    { symbol: 'In', name: 'Interpret.', family: 'validation', path: '/docs/building-ai-systems/periodic-table/validation#in--interpretability' },
-    { symbol: 'Th', name: 'Thinking', family: 'models', path: '/docs/building-ai-systems/periodic-table/models#th--thinking-models' },
-  ],
-};
-
-const families = [
-  { id: 'reactive', name: 'Reactive', shortName: 'G1' },
-  { id: 'retrieval', name: 'Retrieval', shortName: 'G2' },
-  { id: 'orchestration', name: 'Orchestration', shortName: 'G3' },
-  { id: 'validation', name: 'Validation', shortName: 'G4' },
-  { id: 'models', name: 'Models', shortName: 'G5' },
-];
-
-const rows = [
-  { id: 'row1', name: 'Primitives', number: 1 },
-  { id: 'row2', name: 'Compositions', number: 2 },
-  { id: 'row3', name: 'Deployment', number: 3 },
-  { id: 'row4', name: 'Emerging', number: 4 },
-];
+import {elements, families, rows} from './data';
 
 function Element({ symbol, name, family, path, rowName, isHighlighted }) {
-  const className = `${styles.element} ${styles[`element${family.charAt(0).toUpperCase() + family.slice(1)}`]} ${!isHighlighted ? styles.elementDimmed : ''}`;
+  const className = `${styles.element} pt-${family} ${!isHighlighted ? styles.elementDimmed : ''}`;
   
   return (
     <Link
@@ -69,7 +20,7 @@ function Element({ symbol, name, family, path, rowName, isHighlighted }) {
 
 function FamilyHeader({ family }) {
   return (
-    <div className={`${styles.familyHeader} ${styles[`header${family.id.charAt(0).toUpperCase() + family.id.slice(1)}`]}`}>
+    <div className={`${styles.familyHeader} pt-${family.id}`}>
       <span className={styles.familyName}>{family.name}</span>
     </div>
   );

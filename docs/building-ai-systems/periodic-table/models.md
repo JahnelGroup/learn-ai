@@ -21,18 +21,6 @@ All the orchestration, retrieval, and validation in the world doesn't matter wit
 
 ## Lg — LLM
 
-```
-Position in Periodic Table:
-
-G5: Models Family
-┌──────────────────────────┐
-│  → [LLM]                 │  Row 1: Primitives
-│     Multi-modal          │  Row 2: Compositions
-│     Small Models         │  Row 3: Deployment
-│     Thinking Models      │  Row 4: Emerging
-└──────────────────────────┘
-```
-
 ### What It Is
 
 **Large Language Models (LLMs) are the core reasoning engines, including GPT-4, Claude, Gemini, Llama, and others.** Trained on vast text, they're the primitive capability everything else builds on.
@@ -128,18 +116,6 @@ LLMs are the foundation of modern AI:
 ---
 
 ## Mm — Multi-modal
-
-```
-Position in Periodic Table:
-
-G5: Models Family
-┌──────────────────────────┐
-│     LLM                  │  Row 1: Primitives
-│  → [Multi-modal]         │  Row 2: Compositions
-│     Small Models         │  Row 3: Deployment
-│     Thinking Models      │  Row 4: Emerging
-└──────────────────────────┘
-```
 
 ### What It Is
 
@@ -241,18 +217,6 @@ Images are tokenized differently than text:
 ---
 
 ## Sm — Small Models
-
-```
-Position in Periodic Table:
-
-G5: Models Family
-┌──────────────────────────┐
-│     LLM                  │  Row 1: Primitives
-│     Multi-modal          │  Row 2: Compositions
-│  → [Small Models]        │  Row 3: Deployment
-│     Thinking Models      │  Row 4: Emerging
-└──────────────────────────┘
-```
 
 ### What It Is
 
@@ -372,18 +336,6 @@ Savings: 95%+ reduction in ongoing costs
 ---
 
 ## Th — Thinking Models
-
-```
-Position in Periodic Table:
-
-G5: Models Family
-┌──────────────────────────┐
-│     LLM                  │  Row 1: Primitives
-│     Multi-modal          │  Row 2: Compositions
-│     Small Models         │  Row 3: Deployment
-│  → [Thinking Models]     │  Row 4: Emerging
-└──────────────────────────┘
-```
 
 ### What It Is
 

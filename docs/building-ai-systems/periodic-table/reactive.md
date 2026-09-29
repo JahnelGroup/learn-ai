@@ -4,11 +4,11 @@ title: Reactive Family
 sidebar_position: 2
 ---
 
-# Reactive Family (G1)
+# Reactive Family (Group 1)
 
 **These elements are "reactive" because small changes produce dramatically different outputs.**
 
-This is the action family, from giving instructions to autonomous operation. A single word change in a prompt can completely transform the output. An agent given slightly different goals will take entirely different actions.
+This is the family where actions are taken, from giving instructions to autonomous operation. A single word change in a prompt can completely transform the output. An agent given slightly different goals will take entirely different actions.
 
 | Element | Name | Row | Description |
 |---------|------|-----|-------------|
@@ -20,18 +20,6 @@ This is the action family, from giving instructions to autonomous operation. A s
 ---
 
 ## Pr — Prompts
-
-```
-Position in Periodic Table:
-
-G1: Reactive Family
-┌──────────────────────┐
-│  → [Prompts]         │  Row 1: Primitives
-│     Function Call    │  Row 2: Compositions
-│     Agents           │  Row 3: Deployment
-│     Multi-Agent      │  Row 4: Emerging
-└──────────────────────┘
-```
 
 ### What It Is
 
@@ -99,18 +87,6 @@ Code to review:
 ---
 
 ## Fc — Function Calling
-
-```
-Position in Periodic Table:
-
-G1: Reactive Family
-┌──────────────────────┐
-│     Prompts          │  Row 1: Primitives
-│  → [Function Call]   │  Row 2: Compositions
-│     Agents           │  Row 3: Deployment
-│     Multi-Agent      │  Row 4: Emerging
-└──────────────────────┘
-```
 
 ### What It Is
 
@@ -180,18 +156,6 @@ Function calling transforms LLMs from text generators into action takers. It's t
 ---
 
 ## Ag — Agents
-
-```
-Position in Periodic Table:
-
-G1: Reactive Family
-┌──────────────────────┐
-│     Prompts          │  Row 1: Primitives
-│     Function Call    │  Row 2: Compositions
-│  → [Agents]          │  Row 3: Deployment
-│     Multi-Agent      │  Row 4: Emerging
-└──────────────────────┘
-```
 
 ### What It Is
 
@@ -266,18 +230,6 @@ Agents represent a shift from AI as a tool to AI as a worker. Instead of asking 
 ---
 
 ## Ma — Multi-agent
-
-```
-Position in Periodic Table:
-
-G1: Reactive Family
-┌──────────────────────┐
-│     Prompts          │  Row 1: Primitives
-│     Function Call    │  Row 2: Compositions
-│     Agents           │  Row 3: Deployment
-│  → [Multi-Agent]     │  Row 4: Emerging
-└──────────────────────┘
-```
 
 ### What It Is
 

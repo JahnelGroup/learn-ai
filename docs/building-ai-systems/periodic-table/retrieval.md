@@ -21,18 +21,6 @@ Three time scales of memory: runtime (context), persistent (vector databases), a
 
 ## Em — Embeddings
 
-```
-Position in Periodic Table:
-
-G2: Retrieval Family
-┌──────────────────────┐
-│  → [Embeddings]      │  Row 1: Primitives
-│     Vector DB        │  Row 2: Compositions
-│     Fine-tuning      │  Row 3: Deployment
-│     Synthetic Data   │  Row 4: Emerging
-└──────────────────────┘
-```
-
 ### What It Is
 
 **Embeddings are numerical representations of meaning.** Text becomes vectors (lists of numbers) where similar meanings have similar numbers. "Happy" and "joyful" will have similar embeddings, even though they share no letters.
@@ -87,18 +75,6 @@ Embeddings unlock semantic understanding. Instead of searching for exact keyword
 ---
 
 ## Vx — Vector DB
-
-```
-Position in Periodic Table:
-
-G2: Retrieval Family
-┌──────────────────────┐
-│     Embeddings       │  Row 1: Primitives
-│  → [Vector DB]       │  Row 2: Compositions
-│     Fine-tuning      │  Row 3: Deployment
-│     Synthetic Data   │  Row 4: Emerging
-└──────────────────────┘
-```
 
 ### What It Is
 
@@ -158,18 +134,6 @@ You can't do semantic search at scale without specialized storage. Vector databa
 ---
 
 ## Ft — Fine-tuning
-
-```
-Position in Periodic Table:
-
-G2: Retrieval Family
-┌──────────────────────┐
-│     Embeddings       │  Row 1: Primitives
-│     Vector DB        │  Row 2: Compositions
-│  → [Fine-tuning]     │  Row 3: Deployment
-│     Synthetic Data   │  Row 4: Emerging
-└──────────────────────┘
-```
 
 ### What It Is
 
@@ -235,18 +199,6 @@ Fine-tuning enables:
 ---
 
 ## Sy — Synthetic Data
-
-```
-Position in Periodic Table:
-
-G2: Retrieval Family
-┌──────────────────────┐
-│     Embeddings       │  Row 1: Primitives
-│     Vector DB        │  Row 2: Compositions
-│     Fine-tuning      │  Row 3: Deployment
-│  → [Synthetic Data]  │  Row 4: Emerging
-└──────────────────────┘
-```
 
 ### What It Is
 
