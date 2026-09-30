@@ -105,7 +105,7 @@ LLMs are the foundation of modern AI:
 | **Long documents** | Large context models (Claude, Gemini) |
 | **Multimodal** | Vision-capable models |
 
-### Tier Relevance
+### Learning Tier Relevance
 
 | Tier | Expectation |
 |------|-------------|
@@ -206,7 +206,7 @@ Images are tokenized differently than text:
 - **Spatial reasoning:** Understanding layouts can be imperfect
 - **Small details:** Fine print may be missed
 
-### Tier Relevance
+### Learning Tier Relevance
 
 | Tier | Expectation |
 |------|-------------|
@@ -325,7 +325,7 @@ Small model (Llama 3 8B, self-hosted):
 Savings: 95%+ reduction in ongoing costs
 ```
 
-### Tier Relevance
+### Learning Tier Relevance
 
 | Tier | Expectation |
 |------|-------------|
@@ -469,7 +469,7 @@ Key characteristics shared by mature reasoning models: auditable chain-of-though
 - **Opaque reasoning:** Internal thoughts often hidden
 - **New failure modes:** Can reason itself into wrong answers
 
-### Tier Relevance
+### Learning Tier Relevance
 
 | Tier | Expectation |
 |------|-------------|

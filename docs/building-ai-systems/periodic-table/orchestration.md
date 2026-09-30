@@ -75,7 +75,7 @@ Research shows models pay most attention to:
 4. **Sliding Window:** Keep recent history, summarize or drop older content
 5. **Hierarchical:** Summary of full context + detailed recent context
 
-### Tier Relevance
+### Learning Tier Relevance
 
 | Tier | Expectation |
 |------|-------------|
@@ -151,7 +151,7 @@ The knowledge store can be many things. Vector databases are the most common cho
 - **Too few/many chunks:** Balance context vs. noise
 - **No evaluation:** Not measuring retrieval quality
 
-### Tier Relevance
+### Learning Tier Relevance
 
 | Tier | Expectation |
 |------|-------------|
@@ -221,7 +221,7 @@ Frameworks accelerate development by:
 | **Updates** | Community improvements | Breaking changes |
 | **Debugging** | Logging built-in | Stack traces can be opaque |
 
-### Tier Relevance
+### Learning Tier Relevance
 
 | Tier | Expectation |
 |------|-------------|
@@ -290,7 +290,7 @@ MCP has achieved mainstream adoption as the de facto standard for AI tool integr
 | **Maturity** | Is the protocol stable enough? |
 | **Security** | Does it meet your security requirements? |
 
-### Tier Relevance
+### Learning Tier Relevance
 
 | Tier | Expectation |
 |------|-------------|

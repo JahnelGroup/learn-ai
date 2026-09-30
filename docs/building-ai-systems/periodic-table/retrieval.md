@@ -64,7 +64,7 @@ Embeddings unlock semantic understanding. Instead of searching for exact keyword
 - **Assuming perfection:** Embeddings capture semantic similarity, not factual accuracy
 - **Forgetting updates:** Embedding models improve; re-embed periodically
 
-### Tier Relevance
+### Learning Tier Relevance
 
 | Tier | Expectation |
 |------|-------------|
@@ -123,7 +123,7 @@ You can't do semantic search at scale without specialized storage. Vector databa
 - **Update patterns:** Some indexes are expensive to update
 - **Cost:** Managed services charge by storage and queries
 
-### Tier Relevance
+### Learning Tier Relevance
 
 | Tier | Expectation |
 |------|-------------|
@@ -188,7 +188,7 @@ Fine-tuning enables:
 - **Insufficient examples:** Not enough signal to learn
 - **Neglecting evaluation:** No way to know if it worked
 
-### Tier Relevance
+### Learning Tier Relevance
 
 | Tier | Expectation |
 |------|-------------|
@@ -245,7 +245,7 @@ Quality training data is often the bottleneck in AI development. Synthetic data 
 4. **Track provenance:** Know what's real vs. synthetic
 5. **Watch for leakage:** Ensure test data isn't synthetic
 
-### Tier Relevance
+### Learning Tier Relevance
 
 | Tier | Expectation |
 |------|-------------|

@@ -21,33 +21,31 @@ This is the family where actions are taken, from giving instructions to autonomo
 
 ## Pr — Prompts
 
-### What It Is
-
 **Prompts are the instructions given to an AI model.** They are the fundamental interface between human intent and AI capability. One word change can completely transform output.
 
-### Why It Matters
+### Why Prompting Matters
 
-Prompts are the most accessible and powerful lever you have over AI behavior. Before you reach for complex solutions like fine-tuning or agents, master prompting. Most AI problems are actually prompting problems in disguise.
+Prompts are the most accessible and powerful lever you have over AI behavior. Before you reach for complex solutions like fine-tuning or agents, master the act of prompting. Most AI problems are actually prompting problems in disguise.
 
 ### Prompt Anatomy
 
-A well-structured prompt typically includes:
+A well-structured prompt typically includes the following:
 
 1. **Role/Persona:** Who the AI should be ("You are an expert code reviewer...")
 2. **Context:** Background information the AI needs
-3. **Task:** What you want it to do
+3. **Task:** What work you want the AI to do
 4. **Format:** How the output should be structured
 5. **Constraints:** What to avoid or limits to respect
-6. **Examples:** Demonstrations of desired behavior (few-shot)
+6. **Examples** (optional): Demonstrations of desired behavior
 
-### Prompt Patterns
+### Prompting Strategies
 
 | Pattern | Description | When to Use |
 |---------|-------------|-------------|
-| **Zero-shot** | No examples, just instructions | Simple, well-defined tasks |
-| **Few-shot** | Include examples of desired behavior | Complex or ambiguous tasks |
-| **Chain-of-thought** | Ask model to reason step by step | Math, logic, complex reasoning |
-| **Role-based** | Assign a specific persona | Domain expertise, tone control |
+| **Zero-shot** | No examples are provided for the AI to reference | Simple, well-defined tasks where examples would be overkill |
+| **Few-shot** | Include a few examples of desired behavior | Complex or ambiguous tasks where misinterpretation is likely |
+| **Chain-of-thought (COT)** | Ask model to reason step by step | Math, logic, complex reasoning, counting the number of 'E's in 'seventeen' |
+| **Role-based** | Assign a specific persona | Domain expertise, tone control, viewpoint simulation |
 
 ### Practical Example
 
@@ -76,11 +74,11 @@ Code to review:
 [code here]
 ```
 
-### Tier Relevance
+### Learning Tier Relevance
 
 | Tier | Expectation |
 |------|-------------|
-| **Foundation** | Write effective prompts with clear structure and iteration |
+| **Foundation** | Write effective prompts with clear structure and identify ways to improve an existing prompt |
 | **Practitioner** | Design prompt templates for production systems |
 | **Expert** | Optimize prompts for cost, latency, and reliability |
 
@@ -88,20 +86,20 @@ Code to review:
 
 ## Fc — Function Calling
 
-### What It Is
-
 **Function calling is when an LLM invokes external tools or APIs to take action.** The model decides which function to call and with what parameters, bridging AI reasoning to real-world systems.
 
-### Why It Matters
+### Why Function Calling Matters
 
-Function calling transforms LLMs from text generators into action takers. It's the bridge between "the AI understands what I want" and "the AI actually does it."
+When LLMs can invoke functions, they gain additional capabilities on top of text generation. Before, the AI was limited to understanding what you want; now, it can actually do it.
 
-### How It Works
+Defining functions for LLMs also provides repeatable structure and adds a level of determinism that can save you from writing the same prompt again and again requesting the same action.
+
+### How Function Invocation Works
 
 1. You define available functions with schemas (name, description, parameters)
-2. User sends a message
+2. User submits a prompt
 3. Model decides if a function should be called
-4. Model outputs structured function call (JSON)
+4. Model outputs structured function call
 5. Your code executes the function
 6. Result is fed back to the model
 7. Model generates final response
@@ -133,23 +131,26 @@ Function calling transforms LLMs from text generators into action takers. It's t
 
 | Aspect | Consideration |
 |--------|---------------|
-| **Schema design** | Clear descriptions help the model choose correctly |
-| **Error handling** | Functions fail, so plan for it |
-| **Security** | Validate parameters before execution |
-| **Cost** | Each function call adds tokens and latency |
+| **Schema design** | Clear descriptions help the model choose the right situations in which to invoke your function |
+| **Error handling** | Functions can fail, so insulate function calls with fallback code |
+| **Security** | Validate function parameters before execution |
+| **Cost** | Each function call burns tokens and can increase latency |
 
 ### Common Patterns
 
 - **Single function:** One tool for a specific task
 - **Multiple functions:** Model chooses from several tools
+  - Example: Prompted to create a diagram, AI chooses the right tool: ASCII, Mermaid, DBML, etc
 - **Parallel calls:** Multiple functions called simultaneously
+  - Example: Prompted to review code, AI invokes one tool to load the ticket, another to search for relevant documentation
 - **Sequential chains:** Output of one function feeds the next
+  - Example: Prompted to plan a trip, AI first invokes our weather tool above, and based on the output invokes a search function for relevant activities given that weather
 
-### Tier Relevance
+### Learning Tier Relevance
 
 | Tier | Expectation |
 |------|-------------|
-| **Foundation** | Understand the concept and when it applies |
+| **Foundation** | Understand the concept of calling functions and provide everyday examples |
 | **Practitioner** | Implement function calling with error handling |
 | **Expert** | Design function schemas for complex multi-tool systems |
 
@@ -219,7 +220,7 @@ Agents represent a shift from AI as a tool to AI as a worker. Instead of asking 
 - Tasks requiring guaranteed deterministic behavior
 - High-stakes operations without human oversight
 
-### Tier Relevance
+### Learning Tier Relevance
 
 | Tier | Expectation |
 |------|-------------|
@@ -285,7 +286,7 @@ Some problems are too complex for a single agent with a single perspective. Mult
 
 Multi-agent is still emerging. Patterns are being discovered. Frameworks like AutoGen, CrewAI, and LangGraph provide building blocks, but production deployments remain challenging. Expect rapid evolution.
 
-### Tier Relevance
+### Learning Tier Relevance
 
 | Tier | Expectation |
 |------|-------------|
