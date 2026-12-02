@@ -90,9 +90,9 @@ Code to review:
 
 ### Why Function Calling Matters
 
-When LLMs can invoke functions, they gain additional capabilities on top of text generation. Before, the AI was limited to understanding what you want; now, it can actually do it.
+When LLMs can invoke functions, they gain additional capabilities on top of text generation. Before, the AI was limited to understanding what you want; with functions, it can accomplish much of this on your behalf.
 
-Defining functions for LLMs also provides repeatable structure and adds a level of determinism that can save you from writing the same prompt again and again requesting the same action.
+Defining a function for LLMs to use also provides a repeatable structure and adds a level of determinism that can save you from writing the same prompt again and again requesting the same action.
 
 ### How Function Invocation Works
 
@@ -158,29 +158,19 @@ Defining functions for LLMs also provides repeatable structure and adds a level 
 
 ## Ag — Agents
 
-### What It Is
-
 **Agents are autonomous AI systems that use think-act-observe loops.** Given a goal, they plan steps, execute actions (often via function calls), observe results, and iterate until complete.
 
-### Why It Matters
+### Why Agents Matter
 
-Agents represent a shift from AI as a tool to AI as a worker. Instead of asking "help me with this step," you can say "accomplish this goal." The agent figures out the steps.
+Agents represent a shift from AI as a tool to AI as a worker. Instead of asking "help me with this step," you can say "accomplish this goal." The agent figures out what steps to take to accomplish that goal.
 
 ### The Agent Loop
 
-```
-┌─────────────────────────────────────┐
-│                                     │
-│  ┌─────────┐    ┌─────────┐        │
-│  │  THINK  │───▶│   ACT   │        │
-│  └─────────┘    └─────────┘        │
-│       ▲              │              │
-│       │              ▼              │
-│       │        ┌─────────┐         │
-│       └────────│ OBSERVE │         │
-│                └─────────┘         │
-│                                     │
-└─────────────────────────────────────┘
+```mermaid
+flowchart LR
+    THINK --> ACT
+    ACT --> OBSERVE
+    OBSERVE --> THINK
 ```
 
 1. **Think:** Analyze current state, plan next action
@@ -200,11 +190,11 @@ Agents represent a shift from AI as a tool to AI as a worker. Instead of asking 
 
 ### Challenges
 
-- **Runaway loops:** Agent keeps trying without progress
+- **Runaway loops:** Agent keeps trying without meaningful progress
 - **Wrong tool selection:** Agent picks inappropriate actions
 - **Context accumulation:** Memory fills up over long runs
 - **Cost explosion:** Many iterations = many API calls
-- **Unpredictable behavior:** Hard to test all paths
+- **Unpredictable behavior:** Hard to test all execution paths
 
 ### When to Use Agents
 
@@ -224,7 +214,7 @@ Agents represent a shift from AI as a tool to AI as a worker. Instead of asking 
 
 | Tier | Expectation |
 |------|-------------|
-| **Foundation** | Understand the agent concept and loop |
+| **Foundation** | Understand the agent concept and workflow loop |
 | **Practitioner** | Build agents with tools and termination conditions |
 | **Expert** | Design robust agents with error handling and observability |
 
@@ -232,43 +222,43 @@ Agents represent a shift from AI as a tool to AI as a worker. Instead of asking 
 
 ## Ma — Multi-agent
 
-### What It Is
+**Multi-agent systems involve multiple AI agents working together, debating, collaborating, and specializing.** Perhaps one agent researches, another writes, and yet another critiques. Emergent capability is able to arise from their rapid coordination and iteration.
 
-**Multi-agent systems involve multiple AI agents working together, debating, collaborating, and specializing.** One agent researches, another writes, another critiques. Emergent capability arises from their coordination.
-
-### Why It Matters
+### Why Multi-Agent Systems Matter
 
 Some problems are too complex for a single agent with a single perspective. Multi-agent systems can:
 - Divide labor among specialists
 - Provide checks and balances through debate
 - Scale to larger, more complex tasks
 - Mirror human team dynamics
+- Control context for each agent to limit scope and increase accuracy
 
 ### Multi-agent Patterns
 
 | Pattern | Description | Example |
 |---------|-------------|---------|
-| **Hierarchical** | Manager agent delegates to workers | PM agent assigns tasks to coder and tester agents |
+| **Hierarchical** | Manager agent delegates to workers | PM agent prioritizes and assigns tasks to coder and tester agents |
 | **Collaborative** | Peers work together on shared goal | Research agent and writing agent co-author a report |
 | **Adversarial** | Agents debate or compete | Generator agent vs. critic agent |
 | **Pipeline** | Output of one feeds the next | Draft → Edit → Review → Publish |
 
 ### Coordination Mechanisms
 
-- **Shared memory:** All agents read/write to common state
+- **Shared memory:** All agents read/write to a common state
 - **Message passing:** Agents communicate directly
-- **Orchestrator:** Central agent coordinates others
-- **Emergent:** Agents self-organize based on rules
+- **Orchestrator:** Central agent spawns, retires, and coordinates others
+- **Autonomous:** Agents self-organize based on rules
 
 ### Challenges
 
-- **Communication overhead:** Agents talking adds latency and cost
-- **Coordination failures:** Agents working at cross-purposes
+- **Communication overhead:** Agents talking adds latency and cost, or an orchestrator passes full context when it delegates
+- **Coordination failures:** Agents working on the same task or on overlapping purposes
 - **Debugging complexity:** Harder to trace issues across agents
 - **Consistency:** Keeping shared state synchronized
 - **Termination:** Knowing when the system is "done"
+- **Bloat:** Subagents are spun up for capabilities that a tool call could handle in milliseconds 
 
-### When to Use Multi-agent
+### When to Use Multi-agent systems
 
 **Good fit:**
 - Complex tasks benefiting from specialization
@@ -282,9 +272,14 @@ Some problems are too complex for a single agent with a single perspective. Mult
 - When single-agent reliability is already a challenge
 - Limited budget (multiplies API costs)
 
-### Current State (Updated February 2026)
+### Current State (Updated November 2026)
 
-Multi-agent is still emerging. Patterns are being discovered. Frameworks like AutoGen, CrewAI, and LangGraph provide building blocks, but production deployments remain challenging. Expect rapid evolution.
+Multi-agent systems have moved from early experimentation into pragmatic production use, with clearer consensus on tooling and when *not* to split work across agents:
+
+- **Framework consolidation and maturity:** AutoGen was archived in October 2026 and succeeded by the **Microsoft Agent Framework** (GA since April 2026, unifying AutoGen and Semantic Kernel). **LangGraph** and **CrewAI** (with event-driven Flows) have stabilized in 1.x releases with state checkpointing and human-in-the-loop approvals, alongside provider-native kits such as **Google ADK**, the **OpenAI Agents SDK**, and the **Claude Agent SDK**.
+- **Open interoperability:** The **Agent2Agent (A2A)** protocol has become the standard way for agents to discover and talk to each other across service, language, and organizational boundaries (complementing MCP for tools), while in-process agent-as-tool calls remain preferred within a single runtime.
+- **Simpler defaults, targeted parallelism:** Teams increasingly fold unnecessary router or specialist subagents back into a single well-tooled agent loop, reserving multi-agent orchestration for genuinely parallel work, isolated contexts (such as separate git worktrees), and adversarial verification.
+- **Production infrastructure:** Durable execution engines (e.g., Temporal, Restate) and purpose-built, isolated agent runtimes with checkpoint/restore, per-agent identity, and governance are maturing to address reliability and security—though cost, latency, and coordination overhead still demand careful measurement.
 
 ### Learning Tier Relevance
 
