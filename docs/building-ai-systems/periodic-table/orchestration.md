@@ -21,18 +21,6 @@ You can't orchestrate one thing. This family only exists through combination. Co
 
 ## Cw — Context Windows
 
-```
-Position in Periodic Table:
-
-G3: Orchestration Family
-┌──────────────────────────┐
-│  → [Context Windows]     │  Row 1: Primitives
-│     RAG                  │  Row 2: Compositions
-│     Frameworks           │  Row 3: Deployment
-│     MCP                  │  Row 4: Emerging
-└──────────────────────────┘
-```
-
 ### What It Is
 
 **Context windows are the limited space an LLM can "see" at once.** Managing what goes into context is fundamental orchestration. Every token costs money and attention. Think of it as the model's working memory.
@@ -87,7 +75,7 @@ Research shows models pay most attention to:
 4. **Sliding Window:** Keep recent history, summarize or drop older content
 5. **Hierarchical:** Summary of full context + detailed recent context
 
-### Tier Relevance
+### Learning Tier Relevance
 
 | Tier | Expectation |
 |------|-------------|
@@ -98,18 +86,6 @@ Research shows models pay most attention to:
 ---
 
 ## Rg — RAG
-
-```
-Position in Periodic Table:
-
-G3: Orchestration Family
-┌──────────────────────────┐
-│     Context Windows      │  Row 1: Primitives
-│  → [RAG]                 │  Row 2: Compositions
-│     Frameworks           │  Row 3: Deployment
-│     MCP                  │  Row 4: Emerging
-└──────────────────────────┘
-```
 
 ### What It Is
 
@@ -175,7 +151,7 @@ The knowledge store can be many things. Vector databases are the most common cho
 - **Too few/many chunks:** Balance context vs. noise
 - **No evaluation:** Not measuring retrieval quality
 
-### Tier Relevance
+### Learning Tier Relevance
 
 | Tier | Expectation |
 |------|-------------|
@@ -186,18 +162,6 @@ The knowledge store can be many things. Vector databases are the most common cho
 ---
 
 ## Fw — Frameworks
-
-```
-Position in Periodic Table:
-
-G3: Orchestration Family
-┌──────────────────────────┐
-│     Context Windows      │  Row 1: Primitives
-│     RAG                  │  Row 2: Compositions
-│  → [Frameworks]          │  Row 3: Deployment
-│     MCP                  │  Row 4: Emerging
-└──────────────────────────┘
-```
 
 ### What It Is
 
@@ -257,7 +221,7 @@ Frameworks accelerate development by:
 | **Updates** | Community improvements | Breaking changes |
 | **Debugging** | Logging built-in | Stack traces can be opaque |
 
-### Tier Relevance
+### Learning Tier Relevance
 
 | Tier | Expectation |
 |------|-------------|
@@ -268,18 +232,6 @@ Frameworks accelerate development by:
 ---
 
 ## Mc — MCP
-
-```
-Position in Periodic Table:
-
-G3: Orchestration Family
-┌──────────────────────────┐
-│     Context Windows      │  Row 1: Primitives
-│     RAG                  │  Row 2: Compositions
-│     Frameworks           │  Row 3: Deployment
-│  → [MCP]                 │  Row 4: Emerging
-└──────────────────────────┘
-```
 
 ### What It Is
 
@@ -338,7 +290,7 @@ MCP has achieved mainstream adoption as the de facto standard for AI tool integr
 | **Maturity** | Is the protocol stable enough? |
 | **Security** | Does it meet your security requirements? |
 
-### Tier Relevance
+### Learning Tier Relevance
 
 | Tier | Expectation |
 |------|-------------|

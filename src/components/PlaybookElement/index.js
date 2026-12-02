@@ -5,27 +5,27 @@ const familyStyles = {
   reactive: {
     '--border-color': 'var(--color-reactive)',
     '--bg-color': 'var(--color-reactive-light)',
-    badge: 'element-reactive',
+    badge: 'pt-reactive',
   },
   retrieval: {
     '--border-color': 'var(--color-retrieval)',
     '--bg-color': 'var(--color-retrieval-light)',
-    badge: 'element-retrieval',
+    badge: 'pt-retrieval',
   },
   orchestration: {
     '--border-color': 'var(--color-orchestration)',
     '--bg-color': 'var(--color-orchestration-light)',
-    badge: 'element-orchestration',
+    badge: 'pt-orchestration',
   },
   validation: {
     '--border-color': 'var(--color-validation)',
     '--bg-color': 'var(--color-validation-light)',
-    badge: 'element-validation',
+    badge: 'pt-validation',
   },
   models: {
     '--border-color': 'var(--color-models)',
     '--bg-color': 'var(--color-models-light)',
-    badge: 'element-models',
+    badge: 'pt-models',
   },
 };
 

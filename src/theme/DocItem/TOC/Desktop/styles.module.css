@@ -1,0 +1,16 @@
+.stack {
+  position: sticky;
+  top: calc(var(--ifm-navbar-height) + 1rem);
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100vh - var(--ifm-navbar-height) - 2rem);
+  background: var(--ifm-background-color);
+}
+
+.stack :global(.theme-doc-toc-desktop) {
+  position: static;
+  top: auto;
+  flex: 1 1 auto;
+  min-height: 0;
+  max-height: none;
+}

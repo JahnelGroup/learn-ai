@@ -17,15 +17,30 @@
 
   /* Periodic Table Family Colors */
   --color-reactive: #e74c3c;
+  --color-reactive-ink: #c0392b;
   --color-reactive-light: #fadbd8;
+  --color-reactive-header-start: var(--color-reactive-light);
+  --color-reactive-header-end: #f5b7b1;
   --color-retrieval: #f39c12;
+  --color-retrieval-ink: #b7791f;
   --color-retrieval-light: #fdebd0;
+  --color-retrieval-header-start: var(--color-retrieval-light);
+  --color-retrieval-header-end: #f9e79f;
   --color-orchestration: #3498db;
+  --color-orchestration-ink: #2874a6;
   --color-orchestration-light: #d6eaf8;
+  --color-orchestration-header-start: var(--color-orchestration-light);
+  --color-orchestration-header-end: #aed6f1;
   --color-validation: #27ae60;
+  --color-validation-ink: #1e8449;
   --color-validation-light: #d5f4e6;
+  --color-validation-header-start: var(--color-validation-light);
+  --color-validation-header-end: #a9dfbf;
   --color-models: #9b59b6;
+  --color-models-ink: #7d3c98;
   --color-models-light: #e8daef;
+  --color-models-header-start: var(--color-models-light);
+  --color-models-header-end: #d2b4de;
 }
 
 [data-theme='dark'] {
@@ -37,6 +52,31 @@
   --ifm-color-primary-lighter: #7bbfe0;
   --ifm-color-primary-lightest: #a5d3ea;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+
+  --color-reactive-ink: #e74c3c;
+  --color-reactive-light: rgba(231, 76, 60, 0.2);
+  --color-reactive-header-start: rgba(231, 76, 60, 0.3);
+  --color-reactive-header-end: rgba(231, 76, 60, 0.2);
+  --color-retrieval-ink: #f39c12;
+  --color-retrieval-light: rgba(243, 156, 18, 0.2);
+  --color-retrieval-header-start: rgba(243, 156, 18, 0.3);
+  --color-retrieval-header-end: rgba(243, 156, 18, 0.2);
+  --color-orchestration-ink: #5dade2;
+  --color-orchestration-light: rgba(52, 152, 219, 0.2);
+  --color-orchestration-header-start: rgba(52, 152, 219, 0.3);
+  --color-orchestration-header-end: rgba(52, 152, 219, 0.2);
+  --color-validation-ink: #58d68d;
+  --color-validation-light: rgba(39, 174, 96, 0.2);
+  --color-validation-header-start: rgba(39, 174, 96, 0.3);
+  --color-validation-header-end: rgba(39, 174, 96, 0.2);
+  --color-models-ink: #bb8fce;
+  --color-models-light: rgba(155, 89, 182, 0.2);
+  --color-models-header-start: rgba(155, 89, 182, 0.3);
+  --color-models-header-end: rgba(155, 89, 182, 0.2);
+}
+
+.markdown :is(h1, h2, h3, h4, h5, h6) {
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 0.5rem);
 }
 
 /* Hero Section */
@@ -109,60 +149,51 @@
   margin-top: 0.25rem;
 }
 
-/* Family Colors */
-.element-reactive {
-  background-color: var(--color-reactive-light);
-  color: var(--color-reactive);
-  border-color: var(--color-reactive);
+/* Family colors. Components set one of these classes; paints read the variables. */
+.pt-reactive {
+  --pt-ink: var(--color-reactive-ink);
+  --pt-fill: var(--color-reactive-light);
+  --pt-border: var(--color-reactive);
+  --pt-header-start: var(--color-reactive-header-start);
+  --pt-header-end: var(--color-reactive-header-end);
 }
 
-.element-retrieval {
-  background-color: var(--color-retrieval-light);
-  color: #b7791f;
-  border-color: var(--color-retrieval);
+.pt-retrieval {
+  --pt-ink: var(--color-retrieval-ink);
+  --pt-fill: var(--color-retrieval-light);
+  --pt-border: var(--color-retrieval);
+  --pt-header-start: var(--color-retrieval-header-start);
+  --pt-header-end: var(--color-retrieval-header-end);
 }
 
-.element-orchestration {
-  background-color: var(--color-orchestration-light);
-  color: #2874a6;
-  border-color: var(--color-orchestration);
+.pt-orchestration {
+  --pt-ink: var(--color-orchestration-ink);
+  --pt-fill: var(--color-orchestration-light);
+  --pt-border: var(--color-orchestration);
+  --pt-header-start: var(--color-orchestration-header-start);
+  --pt-header-end: var(--color-orchestration-header-end);
 }
 
-.element-validation {
-  background-color: var(--color-validation-light);
-  color: #1e8449;
-  border-color: var(--color-validation);
+.pt-validation {
+  --pt-ink: var(--color-validation-ink);
+  --pt-fill: var(--color-validation-light);
+  --pt-border: var(--color-validation);
+  --pt-header-start: var(--color-validation-header-start);
+  --pt-header-end: var(--color-validation-header-end);
 }
 
-.element-models {
-  background-color: var(--color-models-light);
-  color: #7d3c98;
-  border-color: var(--color-models);
+.pt-models {
+  --pt-ink: var(--color-models-ink);
+  --pt-fill: var(--color-models-light);
+  --pt-border: var(--color-models);
+  --pt-header-start: var(--color-models-header-start);
+  --pt-header-end: var(--color-models-header-end);
 }
 
-[data-theme='dark'] .element-reactive {
-  background-color: rgba(231, 76, 60, 0.2);
-  color: #e74c3c;
-}
-
-[data-theme='dark'] .element-retrieval {
-  background-color: rgba(243, 156, 18, 0.2);
-  color: #f39c12;
-}
-
-[data-theme='dark'] .element-orchestration {
-  background-color: rgba(52, 152, 219, 0.2);
-  color: #3498db;
-}
-
-[data-theme='dark'] .element-validation {
-  background-color: rgba(39, 174, 96, 0.2);
-  color: #27ae60;
-}
-
-[data-theme='dark'] .element-models {
-  background-color: rgba(155, 89, 182, 0.2);
-  color: #9b59b6;
+.element-badge {
+  background-color: var(--pt-fill);
+  color: var(--pt-ink);
+  border: 2px solid var(--pt-border);
 }
 
 /* Row Headers */

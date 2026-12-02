@@ -21,18 +21,6 @@ Quality isn't optional. It's what separates demos from production. Evaluation me
 
 ## Ev — Evaluation
 
-```
-Position in Periodic Table:
-
-G4: Validation Family
-┌──────────────────────────┐
-│  → [Evaluation]          │  Row 1: Primitives
-│     Guardrails           │  Row 2: Compositions
-│     Red Teaming          │  Row 3: Deployment
-│     Interpretability     │  Row 4: Emerging
-└──────────────────────────┘
-```
-
 ### What It Is
 
 **Evaluation is measuring AI quality through metrics, benchmarks, and human assessment.** If you can't measure it, you can't improve it. The foundation of all quality work.
@@ -109,7 +97,7 @@ Automated metrics are proxies. They correlate with quality but don't capture eve
 - **One-time evaluation:** Not monitoring after deployment
 - **No human validation:** Trusting metrics without sanity checks
 
-### Tier Relevance
+### Learning Tier Relevance
 
 | Tier | Expectation |
 |------|-------------|
@@ -120,18 +108,6 @@ Automated metrics are proxies. They correlate with quality but don't capture eve
 ---
 
 ## Gr — Guardrails
-
-```
-Position in Periodic Table:
-
-G4: Validation Family
-┌──────────────────────────┐
-│     Evaluation           │  Row 1: Primitives
-│  → [Guardrails]          │  Row 2: Compositions
-│     Red Teaming          │  Row 3: Deployment
-│     Interpretability     │  Row 4: Emerging
-└──────────────────────────┘
-```
 
 ### What It Is
 
@@ -227,7 +203,7 @@ Input → Input Guardrails → Model → Output Guardrails → Response
 | **Rebuff** | Prompt injection detection |
 | **Lakera Guard** | Security-focused |
 
-### Tier Relevance
+### Learning Tier Relevance
 
 | Tier | Expectation |
 |------|-------------|
@@ -238,18 +214,6 @@ Input → Input Guardrails → Model → Output Guardrails → Response
 ---
 
 ## Rt — Red Teaming
-
-```
-Position in Periodic Table:
-
-G4: Validation Family
-┌──────────────────────────┐
-│     Evaluation           │  Row 1: Primitives
-│     Guardrails           │  Row 2: Compositions
-│  → [Red Teaming]         │  Row 3: Deployment
-│     Interpretability     │  Row 4: Emerging
-└──────────────────────────┘
-```
 
 ### What It Is
 
@@ -335,7 +299,7 @@ Malicious content in retrieved documents
 | **Promptfoo** | LLM testing framework |
 | **Custom scripts** | Tailored attack scenarios |
 
-### Tier Relevance
+### Learning Tier Relevance
 
 | Tier | Expectation |
 |------|-------------|
@@ -346,18 +310,6 @@ Malicious content in retrieved documents
 ---
 
 ## In — Interpretability
-
-```
-Position in Periodic Table:
-
-G4: Validation Family
-┌──────────────────────────┐
-│     Evaluation           │  Row 1: Primitives
-│     Guardrails           │  Row 2: Compositions
-│     Red Teaming          │  Row 3: Deployment
-│  → [Interpretability]    │  Row 4: Emerging
-└──────────────────────────┘
-```
 
 ### What It Is
 
@@ -458,7 +410,7 @@ Current AI systems are deployed faster than we can understand them. This creates
 
 Interpretability research aims to close this gap.
 
-### Tier Relevance
+### Learning Tier Relevance
 
 | Tier | Expectation |
 |------|-------------|

@@ -21,18 +21,6 @@ All the orchestration, retrieval, and validation in the world doesn't matter wit
 
 ## Lg — LLM
 
-```
-Position in Periodic Table:
-
-G5: Models Family
-┌──────────────────────────┐
-│  → [LLM]                 │  Row 1: Primitives
-│     Multi-modal          │  Row 2: Compositions
-│     Small Models         │  Row 3: Deployment
-│     Thinking Models      │  Row 4: Emerging
-└──────────────────────────┘
-```
-
 ### What It Is
 
 **Large Language Models (LLMs) are the core reasoning engines, including GPT-4, Claude, Gemini, Llama, and others.** Trained on vast text, they're the primitive capability everything else builds on.
@@ -117,7 +105,7 @@ LLMs are the foundation of modern AI:
 | **Long documents** | Large context models (Claude, Gemini) |
 | **Multimodal** | Vision-capable models |
 
-### Tier Relevance
+### Learning Tier Relevance
 
 | Tier | Expectation |
 |------|-------------|
@@ -128,18 +116,6 @@ LLMs are the foundation of modern AI:
 ---
 
 ## Mm — Multi-modal
-
-```
-Position in Periodic Table:
-
-G5: Models Family
-┌──────────────────────────┐
-│     LLM                  │  Row 1: Primitives
-│  → [Multi-modal]         │  Row 2: Compositions
-│     Small Models         │  Row 3: Deployment
-│     Thinking Models      │  Row 4: Emerging
-└──────────────────────────┘
-```
 
 ### What It Is
 
@@ -230,7 +206,7 @@ Images are tokenized differently than text:
 - **Spatial reasoning:** Understanding layouts can be imperfect
 - **Small details:** Fine print may be missed
 
-### Tier Relevance
+### Learning Tier Relevance
 
 | Tier | Expectation |
 |------|-------------|
@@ -241,18 +217,6 @@ Images are tokenized differently than text:
 ---
 
 ## Sm — Small Models
-
-```
-Position in Periodic Table:
-
-G5: Models Family
-┌──────────────────────────┐
-│     LLM                  │  Row 1: Primitives
-│     Multi-modal          │  Row 2: Compositions
-│  → [Small Models]        │  Row 3: Deployment
-│     Thinking Models      │  Row 4: Emerging
-└──────────────────────────┘
-```
 
 ### What It Is
 
@@ -361,7 +325,7 @@ Small model (Llama 3 8B, self-hosted):
 Savings: 95%+ reduction in ongoing costs
 ```
 
-### Tier Relevance
+### Learning Tier Relevance
 
 | Tier | Expectation |
 |------|-------------|
@@ -372,18 +336,6 @@ Savings: 95%+ reduction in ongoing costs
 ---
 
 ## Th — Thinking Models
-
-```
-Position in Periodic Table:
-
-G5: Models Family
-┌──────────────────────────┐
-│     LLM                  │  Row 1: Primitives
-│     Multi-modal          │  Row 2: Compositions
-│     Small Models         │  Row 3: Deployment
-│  → [Thinking Models]     │  Row 4: Emerging
-└──────────────────────────┘
-```
 
 ### What It Is
 
@@ -517,7 +469,7 @@ Key characteristics shared by mature reasoning models: auditable chain-of-though
 - **Opaque reasoning:** Internal thoughts often hidden
 - **New failure modes:** Can reason itself into wrong answers
 
-### Tier Relevance
+### Learning Tier Relevance
 
 | Tier | Expectation |
 |------|-------------|

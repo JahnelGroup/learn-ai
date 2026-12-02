@@ -21,18 +21,6 @@ Three time scales of memory: runtime (context), persistent (vector databases), a
 
 ## Em — Embeddings
 
-```
-Position in Periodic Table:
-
-G2: Retrieval Family
-┌──────────────────────┐
-│  → [Embeddings]      │  Row 1: Primitives
-│     Vector DB        │  Row 2: Compositions
-│     Fine-tuning      │  Row 3: Deployment
-│     Synthetic Data   │  Row 4: Emerging
-└──────────────────────┘
-```
-
 ### What It Is
 
 **Embeddings are numerical representations of meaning.** Text becomes vectors (lists of numbers) where similar meanings have similar numbers. "Happy" and "joyful" will have similar embeddings, even though they share no letters.
@@ -76,7 +64,7 @@ Embeddings unlock semantic understanding. Instead of searching for exact keyword
 - **Assuming perfection:** Embeddings capture semantic similarity, not factual accuracy
 - **Forgetting updates:** Embedding models improve; re-embed periodically
 
-### Tier Relevance
+### Learning Tier Relevance
 
 | Tier | Expectation |
 |------|-------------|
@@ -87,18 +75,6 @@ Embeddings unlock semantic understanding. Instead of searching for exact keyword
 ---
 
 ## Vx — Vector DB
-
-```
-Position in Periodic Table:
-
-G2: Retrieval Family
-┌──────────────────────┐
-│     Embeddings       │  Row 1: Primitives
-│  → [Vector DB]       │  Row 2: Compositions
-│     Fine-tuning      │  Row 3: Deployment
-│     Synthetic Data   │  Row 4: Emerging
-└──────────────────────┘
-```
 
 ### What It Is
 
@@ -147,7 +123,7 @@ You can't do semantic search at scale without specialized storage. Vector databa
 - **Update patterns:** Some indexes are expensive to update
 - **Cost:** Managed services charge by storage and queries
 
-### Tier Relevance
+### Learning Tier Relevance
 
 | Tier | Expectation |
 |------|-------------|
@@ -158,18 +134,6 @@ You can't do semantic search at scale without specialized storage. Vector databa
 ---
 
 ## Ft — Fine-tuning
-
-```
-Position in Periodic Table:
-
-G2: Retrieval Family
-┌──────────────────────┐
-│     Embeddings       │  Row 1: Primitives
-│     Vector DB        │  Row 2: Compositions
-│  → [Fine-tuning]     │  Row 3: Deployment
-│     Synthetic Data   │  Row 4: Emerging
-└──────────────────────┘
-```
 
 ### What It Is
 
@@ -224,7 +188,7 @@ Fine-tuning enables:
 - **Insufficient examples:** Not enough signal to learn
 - **Neglecting evaluation:** No way to know if it worked
 
-### Tier Relevance
+### Learning Tier Relevance
 
 | Tier | Expectation |
 |------|-------------|
@@ -235,18 +199,6 @@ Fine-tuning enables:
 ---
 
 ## Sy — Synthetic Data
-
-```
-Position in Periodic Table:
-
-G2: Retrieval Family
-┌──────────────────────┐
-│     Embeddings       │  Row 1: Primitives
-│     Vector DB        │  Row 2: Compositions
-│     Fine-tuning      │  Row 3: Deployment
-│  → [Synthetic Data]  │  Row 4: Emerging
-└──────────────────────┘
-```
 
 ### What It Is
 
@@ -293,7 +245,7 @@ Quality training data is often the bottleneck in AI development. Synthetic data 
 4. **Track provenance:** Know what's real vs. synthetic
 5. **Watch for leakage:** Ensure test data isn't synthetic
 
-### Tier Relevance
+### Learning Tier Relevance
 
 | Tier | Expectation |
 |------|-------------|
